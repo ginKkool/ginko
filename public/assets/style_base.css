@@ -1,0 +1,391 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0 auto;
+  background-color: #212121;
+  font-size: 14px; /* Taille de base réduite pour mobile */
+}
+
+.page-wrapper {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: #212121; /* Fond du contenu */
+  min-height: 100vh;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+
+/* navigation */
+
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  margin-left: 0;
+}
+
+.logoGK img {
+  width: 100px;
+  margin-top: 20px;
+}
+
+.ginoKokolo {
+  color: wheat;
+  font-size: 2em;
+  font-family:poiret one;
+  margin-top:50px;
+  margin-left:10px;
+  text-decoration: none;
+}
+.mail {
+  margin: auto;
+
+}
+
+.mail a {
+color: wheat;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+text-decoration: none;
+opacity: 50%;
+font-size: 0.7em;
+padding-left: 10px;
+}
+
+nav {
+  display: flex;
+}
+
+
+/* section nav rubriques */
+
+.flex-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  padding: 16px;
+}
+
+.flex-item {
+  text-decoration: none;
+  color: inherit;
+  flex: 1 2 600px; /* Flex-grow, flex-shrink, flex-basis */
+  /*border: 1px solid #757575;
+  border-radius: 8px;*/
+  padding: 30px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.flex-item:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.flex-item div {
+  text-align: center;
+}
+
+.flex-item h2 {
+  margin-top: 0;
+  color: wheat;
+  font-size: 1em;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* section navigation 2 */
+
+.navigation2 {
+  justify-content: center;
+  margin-top: 5%;
+  margin-bottom: 30px;
+  opacity: 70%;
+}
+
+/* section reconversion */
+
+.rubrique {
+  padding-top: 15px;
+  margin-left: 30px;
+  margin-right: 30px;
+  line-height: 1.7em;
+  margin-bottom: 50px;
+}
+
+h1 {
+  color: #6f4c05;
+  font-size: 1.3em;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin-left: 80px;
+}
+
+p {
+  color: wheat;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1rem;
+  text-align: justify;
+  padding-top: 10px;
+}
+
+@media (max-width: 600px) {
+  p {
+    font-size: 1rem; /* Taille de police plus petite pour les petits écrans */
+    width: 100%; /* Largeur pleine pour les petits écrans */
+  }
+}
+
+.mern-stack {
+  text-align: center;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.logo-reacteur img {
+  transition: transform 0.3s;
+  height: 100px;
+  margin-top: 15px;
+  float: left;
+  margin-right: 15px;
+}
+
+.logo-reacteur:hover img {
+  transform: scale(1.2);
+}
+
+
+/* section bio */
+
+.bio-player {
+  justify-items: center;
+  }
+
+.bio-player h3 {
+  color: wheat;
+  opacity: 50%;
+  font-size: 1em;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  justify-items: center;
+}
+
+.bio-player audio {
+  accent-color: black ;/* Change la couleur principale du lecteur */
+  width: 300px; /* Ajuste la largeur */
+  display: block;
+  margin: 10px auto;
+  opacity: 70%;
+}
+
+
+/* timeline pro */
+
+.bio-timeline {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+
+/* section formation */
+
+.formation-timeline {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  padding-left: 10px;
+  padding-right: 10px;
+  margin-bottom: 50px;
+}
+
+.hard-skills {
+  height: 100%;
+  padding-left: 10px;
+  padding-right: 10px;
+  margin-bottom: 50px;
+  text-align: center;
+
+}
+
+
+
+/* portfolio pro_vidéos */
+
+h4 {
+  color: wheat;
+  font-size: 1em;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin-left: 100px;
+}
+
+
+.video-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-self: center;
+  gap: 80px;
+  max-width: 1000px;
+
+  width: 100%;
+  padding: 20px;
+  margin-bottom: 50px;
+
+}
+
+.video-item {
+  flex: 1 1 calc(50% - 40px);
+  position: relative;
+}
+
+
+.video-item div {
+  padding-top: 56.25%; /* Ratio 16:9 pour les vidéos */
+  position: relative;
+}
+
+.video-item iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 900px) {
+  .video-item {
+      flex: 1 1 calc(50% - 40px);
+  }
+}
+
+@media (max-width: 600px) {
+  .video-item {
+      flex: 1 1 100%;
+  }
+}
+
+
+/* portfolio pro_infographie */
+
+.gallery {
+  column-count: 3; /* Nombre de colonnes par défaut */
+  column-gap: 15px;
+  max-width: 1800px;
+  width: 100%;
+  margin-left: 20px;
+  margin-bottom: 30px;
+  justify-self: center;
+  gap:30px
+}
+
+
+/* Style des images */
+
+.gallery img {
+  width: 100%;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.gallery-item img:hover {
+  transform: scale(1.2);
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 1024px) {
+  .gallery {
+      column-count: 3; /* 3 colonnes sur tablettes */
+  }
+}
+
+@media (max-width: 768px) {
+  .gallery  {
+      column-count: 2; /* 2 colonnes sur mobile */
+  }
+}
+
+@media (max-width: 480px) {
+  .gallery  {
+      column-count: 1; /* 1 colonne sur petits écrans */
+  }
+}
+
+
+/* legende photo */
+
+.caption {
+  bottom: 100px;
+  left: 10px;
+  background-color:#293537;
+  color: wheat;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 10px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.credits {
+  margin:  auto;
+  color: wheat;
+  opacity: 50%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 0.7em;
+}
+
+
+
+/* caroussel 
+
+.box-caroussel {
+  width: 300px;
+  position: relative;
+  gap: 20px;
+  flex-shrink: 0;
+}
+
+.box-caroussel img {
+  
+  width: 100%;
+  object-fit: cover;
+}
+
+
+
+.site {
+  padding-top: 5px;
+  line-height: 20px;
+}
+
+.site a {
+  color: black;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.box-caroussel p {
+  padding-top: 20px;
+  font-size: 14px;
+  font-weight: lighter;
+  line-height: 17px;
+}
+
+.caroussel {
+  display: flex;
+  overflow: scroll;
+  gap: 10px;
+}
